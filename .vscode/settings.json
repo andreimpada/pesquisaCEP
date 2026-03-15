@@ -1,0 +1,6 @@
+{
+  "liveServer.settings.ignoreFiles": [
+    "src/database/**",
+    "server.js"
+  ]
+}

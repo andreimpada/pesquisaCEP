@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PesquisaCEP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Pesquisa CEP</h1>
+    <input type="text" name="valueinput" id="valueinput" oninput="this.value = this.value.replace(/[^0-9]/g, '')" placeholder="Digite o CEP">
+    <button type="button" id="btn-pesquisar">Pesquisar</button>
+
+    <div class="resultado"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="index.js"></script>
+
+</body>
+
+</html>
